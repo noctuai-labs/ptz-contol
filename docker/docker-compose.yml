@@ -1,0 +1,7 @@
+version: '3.9'
+services:
+  nct-ptz-control:
+    image: registry.dev.noctuai.com/nct/nct-ptz-control:0.0.1
+    restart: "always"
+    volumes:
+      - ./camera-presets-config.json:/config/camera-presets-config.json

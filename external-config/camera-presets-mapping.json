@@ -1,0 +1,11 @@
+{
+  "cameraIpAddress": "192.0.2.10",
+  "username": "camera-user",
+  "password": "replace-me",
+  "presets": {
+    "streamId1": "presetName1",
+    "streamId2": "presetName2",
+    "streamId3": "presetName3",
+    "streamId4": "presetName4"
+  }
+}

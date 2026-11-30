@@ -1,0 +1,15 @@
+application:
+  camera-control:
+    preset-locking-time-seconds: ${CAMERA_PRESET_LOCKING_TIME_SECONDS:10}
+    default-preset-return-time-seconds: ${CAMERA_RETURN_TO_DEFAULT_PRESET_TIME_SECONDS:25}
+  preset-config-file-path: ${PRESET_CONFIG_FILE_PATH:external-config/camera-presets-mapping.json}
+  mqtt:
+    server: ${MQTT_SERVER:tcp://localhost:56149}
+    client-id: ${MQTT_CLIENT_ID:nct-bvms}
+  topics:
+    analytics-alarming:
+      fall-detection: ${MQTT_ANALYTICS_ALARMING_FALL_DETECTION:alarming.fall-detection}
+      fire-smoke: ${MQTT_ANALYTICS_ALARMING_FIRE_SMOKE:alarming.fire-smoke}
+      fire-smoke-tunnel: ${MQTT_ANALYTICS_ALARMING_FIRE_SMOKE_TUNNEL:alarming.fire-smoke-tunnel}
+      flare-inspection: ${MQTT_ANALYTICS_ALARMING_FLARE_INSPECTION:alarming.flare-inspection}
+      ppe: ${MQTT_ANALYTICS_PPE:alarming.ppe}
